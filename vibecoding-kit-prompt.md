@@ -60,6 +60,33 @@ Todos os recursos visuais e sonoros do jogo devem ser gerados via código leve, 
 
 * **`make-make.js` & `makerino.xml`**
   * **Função:** Sistema de controle de versão de builds. Sempre que uma nova versão for compilada na pasta `/dist` via `copyfiles.js`, o `make-make.js` diferencia a nova versão da anterior e registra o histórico, hash/versão e alterações no arquivo **`makerino.xml`**.
+---
+
+## 📂 Estrutura de Arquivos e Fluxo em Linha de Código (copie abaixo e salve como prompt-generate.txt)
+
+```text
+/raiz-do-projeto
+├── MCP.js                     # Dispara JS cirúrgico nos arquivos para editar direto onde é preciso
+├── cognitive-abillity.js      # Aprende com os erros e registra em maturity.log para não repetir falhas
+├── maturity.log               # Log de erros anotados um abaixo do outro pulando linha (sem sobrescrever)
+├── prompt.log                 # Histórico de prompts anotados um abaixo do outro pulando linha
+├── IAlongtoken.js             # Economizador de tokens que deixa ações pesadas mais leves
+├── hiddenbrowserhability.js   # Testa o jogo em browser oculto (sem renderizar na tela da IA)
+├── bug-hunt.js                # Procura bugs em todos os scripts/arquivos e manda a IA corrigir
+├── htmlaudioAPI-to-mp3.js     # Gera vários efeitos sonoros .mp3 em boa qualidade via Web Audio API
+├── SVGchar.js                 # Cria personagens em SVG e SVG animado (movimentos, combate, etc.)
+├── SVGeffects.js              # Cria efeitos visuais em SVG com opacidade e animação
+├── SVGmap.js                  # Cria mapas completos em SVG
+├── SVGtiles.js                # Cria tiles modulares em SVG
+├── svgbackground.js           # Cria cenários/backgrounds em SVG
+├── game-editor.html           # Engine visual no-code (HTML + CSS) que exporta configurações em .json
+├── game-data.json             # Dados exportados pelo game-editor.html para guiar a compilação
+├── apply.js                   # Lê o .json do editor e compila gerando uma nova build
+├── copyfiles.js               # Compilador que copia os arquivos finais para /dist (cria /dist se não existir)
+├── make-make.js               # Diferencia a nova versão compilada da anterior e registra o histórico
+├── makerino.xml               # Arquivo XML gerado pelo make-make.js com o controle de versões da /dist
+└── /dist                      # Pasta final compilada pronta para rodar/publicar
+```
 
 ---
 
