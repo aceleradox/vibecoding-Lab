@@ -52,15 +52,16 @@ Leia e siga estritamente a arquitetura definida em:
 https://github.com/aceleradox/vibecoding-Lab/blob/main/hanora-quinzeritta.md
 
 Execute passo a passo no projeto atual:
-1. Crie ou atualize o package.json com Node.js, Express e Socket.io.
-2. Crie e execute linguage-detector.js para escanear o projeto e gerar project-profile.json.
-3. Crie backendtype.js para analisar o ambiente e gerar o servidor hanora-quinzerita.js (com salas, autenticação leve e sincronização em tempo real).
-4. Crie e execute modifymodule.js para adaptar todos os arquivos em npc/, type/, script/ e src/ ao modo online, injetando uma tela de Login obrigatória antes de iniciar.
+1. Crie ou atualize o package.json com Node.js, Express, Socket.io e fs-extra.
+2. Crie e execute linguage-detector.js para escanear o projeto, identificar o nome do jogo e gerar project-profile.json.
+3. Crie e execute copyfiles.js para copiar o projeto inteiro intacto para a pasta dist/<nome-do-jogo>-Online/ (ignorando node_modules, .git e dist), preservando 100% dos arquivos originais na raiz.
+4. Crie backendtype.js para analisar o ambiente e gerar o servidor hanora-quinzerita.js dentro de dist/<nome-do-jogo>-Online/ (com salas, autenticação leve, servidor estático e sincronização em tempo real).
+5. Crie e execute modifymodule.js apontando exclusivamente para dist/<nome-do-jogo>-Online/ para adaptar todos os arquivos em npc/, type/, script/ e src/ ao modo online, injetando uma tela de Login obrigatória antes de iniciar.
 
 Regras importantes:
-- Preserve toda a lógica e mecânica original do projeto.
-- Faça edições cirúrgicas e crie backups (.bak) antes de alterar arquivos.
-- Economize tokens e informe o comando final para rodar o servidor.
+- Nunca modifique os arquivos originais da raiz; trabalhe apenas dentro de dist/<nome-do-jogo>-Online/.
+- Preserve toda a lógica e mecânica original do jogo.
+- Economize tokens fazendo edições cirúrgicas e informe o comando final para rodar o servidor dentro da pasta dist.
 ```
 
 
