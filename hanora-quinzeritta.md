@@ -43,6 +43,28 @@ Atue como um Arquiteto Sênior Full-Stack e de Redes para Jogos. Sua missão é 
 
 ---
 
+---
+
+## ⚡ COMANDO RÁPIDO (COPIAR E COLAR NA IA)
+
+```text
+Leia e siga estritamente a arquitetura definida em:
+https://github.com/aceleradox/vibecoding-Lab/blob/main/hanora-quinzeritta.md
+
+Execute passo a passo no projeto atual:
+1. Crie ou atualize o package.json com Node.js, Express e Socket.io.
+2. Crie e execute linguage-detector.js para escanear o projeto e gerar project-profile.json.
+3. Crie backendtype.js para analisar o ambiente e gerar o servidor hanora-quinzerita.js (com salas, autenticação leve e sincronização em tempo real).
+4. Crie e execute modifymodule.js para adaptar todos os arquivos em npc/, type/, script/ e src/ ao modo online, injetando uma tela de Login obrigatória antes de iniciar.
+
+Regras importantes:
+- Preserve toda a lógica e mecânica original do projeto.
+- Faça edições cirúrgicas e crie backups (.bak) antes de alterar arquivos.
+- Economize tokens e informe o comando final para rodar o servidor.
+```
+
+
+
 ## ⚙️ REGRAS DE EXECUÇÃO PARA A IA
 1. **Economia de Tokens:** Leia apenas os cabeçalhos, imports e exports primeiro. Não reescreva arquivos inteiros se edições pontuais e cirúrgicas resolverem.
 2. **Segurança:** Preserve toda a mecânica original de gameplay, física e loops de renderização, apenas envolvendo-os com os gatilhos de rede.
